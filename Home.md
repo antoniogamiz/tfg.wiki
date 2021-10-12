@@ -1,3 +1,7 @@
+#### Descripción
+
+Una vez establecida la metodología que se va a usar para pasar de un conjunto de tropos (o de cualquier otro sistema no ordenado u ordenado similar), se tratará de resolver el problema de optimización del conjunto de tropos de una película buscando un “rating” máximo, y a la vez una máxima recaudación en taquilla. Es un problema de optimización multiobjetivo, que usaría como conjunto de entrenamiento las películas y tropos de TVTropes e IMDB, y trataría de usar una metodología de Deep Learning para “Aprender” ese modelo, y posteriormente usarlo para maximizar ratings, taquilla o los dos simultáneamente usando algún tipo de metaheurística.
+
 #### Páginas relacionadas
 
 - [tvtropes.org](https://tvtropes.org/)
