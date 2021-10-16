@@ -5,6 +5,8 @@ Una vez establecida la metodología que se va a usar para pasar de un conjunto d
 #### Páginas relacionadas
 
 - [tvtropes.org](https://tvtropes.org/)
+- [tfg tips](https://jj.github.io/que-es-un-trabajo-fin-de-x/tf.html)
+
 #### Papers relacionados
 
 - [The Simpsons did it: Exploring the film trope space and its large scale structure
