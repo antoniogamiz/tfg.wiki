@@ -22,3 +22,7 @@ Una vez establecida la metodología que se va a usar para pasar de un conjunto d
 #### Gestión
 
 - [Información ETSIIT](https://grados.ugr.es/informatica/pages/infoacademica/tfggestion2)
+
+#### Citas
+
+> Cais todos los TFGs son 0% pensamiento, 90% programación y 10% justificación en la memoria. Me gustaría alcanzar un equilibrio que se pareciera más al 15% de pensamiento, 65% de programación (y eso incluye issues/milestones, es decir, planificación) y un 20% de escritura.
